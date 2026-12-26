@@ -1,0 +1,55 @@
+Fetching meta data about packages.
+It may take a few minutes.
+Fetching nx@24.2.1
+
+[7m[1m[32m NX [39m[22m[27m  [32mThe migrate command has run successfully.[39m
+
+- package.json has been updated.
+- migrations.json has been generated.
+
+
+[7m[1m[36m NX [39m[22m[27m  Next steps:
+
+- Make sure package.json changes make sense and then run 'npm install',
+- Run 'npx nx migrate --run-migrations'
+- To learn more go to https://nx.dev/features/automate-updating-dependencies
+- You may run 'npm run nx -- connect-to-nx-cloud' to get faster builds, GitHub integration, and more. Check out https://nx.app
+
+
+[7m[1m[36m NX [39m[22m[27m  Running 'npm install --ignore-scripts' to make sure necessary packages are installed
+
+
+removed 9 packages, changed 9 packages, and audited 362 packages in 3s
+
+62 packages are looking for funding
+  run `npm fund` for details
+
+20 vulnerabilities (1 low, 19 moderate)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+[7m[1m[36m NX [39m[22m[27m  Running migrations from 'migrations.json'
+
+Running the following migrations:
+- nx: 24-2-0-update-ai-agents-to-plugins — Switches the Claude Code, Codex and OpenCode setup that nx configure-ai-agents wrote to the Nx agent plugins (nx@nx-plugins, plus nx-cloud@nx-plugins in workspaces connected to Nx Cloud), and deletes the Nx skills it copied into .agents/skills and .opencode/skills.
+
+── Migration 1 of 1 · nx:24-2-0-update-ai-agents-to-plugins ─────────────
+[2m→ Running generator…[22m
+Ran 24-2-0-update-ai-agents-to-plugins from nx
+  Switches the Claude Code, Codex and OpenCode setup that nx configure-ai-agents wrote to the Nx agent plugins (nx@nx-plugins, plus nx-cloud@nx-plugins in workspaces connected to Nx Cloud), and deletes the Nx skills it copied into .agents/skills and .opencode/skills.
+
+Changes:
+  [37mUPDATE[39m migrate.log
+
+
+
+[7m[1m[32m NX [39m[22m[27m  [32mSuccessfully finished running migrations from 'migrations.json'. This workspace is up to date![39m
+
+1 migration applied, 0 commits created.
+
